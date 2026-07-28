@@ -2,7 +2,6 @@
 .cursorrules
 .cursor/
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -20,8 +19,7 @@ Cargo.lock
 !contracts/**/tests/fixtures/*.wasm
 
 # Environment and secrets
-.env
-.env.*
+temp_auto_push.bat
 !.env.example
 *.key
 *.pem
@@ -43,3 +41,7 @@ debug/
 
 # Maintainer-only GitHub issue tooling (not published)
 # NOTE: /scripts/ is intentionally NOT ignored – deployment scripts are public.
+.gitignore
+branch_structure.json
+config.bat
+node_modules
